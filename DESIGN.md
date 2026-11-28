@@ -83,6 +83,10 @@ the site carried from 2026-08-30.
 small app-icon tile rather than a floating shape. That is deliberate: it says the site is about a
 real application.
 
+**Browsers keep old icons.** The page asks for the mark, tab icon and home-screen icon with a
+`?v=` tag (today `?v=1.6.0`). When any of these pictures changes, change that tag in `index.html`
+and `privacy/index.html`, or Safari keeps showing the old picture.
+
 Any future resize starts from the approved masters in
 `~/Desktop/Current-Work/Workspace-Showcase-Private/logo-redesign/final/`
 (`workspace-labs-logo-3d-1024.png`, `workspace-labs-logo-flat-1024.png`), never from these small files.

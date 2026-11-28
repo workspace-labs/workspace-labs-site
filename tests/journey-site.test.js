@@ -89,7 +89,7 @@ test('the site still opens on a picker instead of the product page', () => {
     if (!href) continue;
     if (rel === 'canonical') continue;
     assert.ok(href.startsWith('assets/'), `a head resource is not a local asset: ${href}`);
-    assert.ok(fs.existsSync(path.join(ROOT, href)), `${href} is referenced but not on disk`);
+    assert.ok(fs.existsSync(path.join(ROOT, href.split("?")[0])), `${href} is referenced but not on disk`);
   }
   assert.doesNotMatch(src, /(archive|concepts)\//, 'the live page points at the archive');
 });
@@ -148,7 +148,7 @@ test('the page loads its pictures from the concepts folder it no longer lives in
   assert.strictEqual(screens.length, 11, 'eleven window pictures on the page');
   for (const s of srcs) {
     assert.ok(s.startsWith('assets/'), `${s} is not a root-relative site path`);
-    assert.ok(fs.existsSync(path.join(ROOT, s)), `${s} is referenced but not on disk`);
+    assert.ok(fs.existsSync(path.join(ROOT, s.split("?")[0])), `${s} is referenced but not on disk`);
   }
   for (const url of [...src.matchAll(/url\('([^']+)'\)/g)].map(m => m[1])) {
     assert.ok(url.startsWith('assets/fonts/'), `${url} is not a root-relative font path`);
@@ -719,7 +719,7 @@ test('Apple finds no contact address, no copyright line, or no privacy policy on
   assert.ok(refs.some(r => r.includes('fonts/')) && refs.some(r => r.includes('logo-mark')),
     'the privacy page must load the bundled font and the mark');
   for (const r of refs) {
-    assert.ok(fs.existsSync(path.join(ROOT, 'privacy', r)), `${r} is referenced by the privacy page but not on disk`);
+    assert.ok(fs.existsSync(path.join(ROOT, 'privacy', r.split('?')[0])), `${r} is referenced by the privacy page but not on disk`);
   }
 });
 

@@ -3,6 +3,15 @@
 All notable changes to this project. The version lives in `package.json` at this code root and
 moves once per board card (Rule 27).
 
+## [1.6.1] - 2026-11-28
+
+- **Safari kept showing the old logo after 1.6.0 went live.** The files on the server were new,
+  but the browser reused its saved copy. The page now asks for the header mark, tab icon and
+  home-screen icon with a `?v=1.6.0` tag, so every browser fetches the new pictures. The tests'
+  "is this file on disk" checks now ignore the tag. `DESIGN.md` says to change the tag whenever
+  these pictures change.
+- Owner's go in chat, no Backloop card.
+
 ## [1.6.0] - 2026-11-28
 
 - **The new loop logo, the one he approved on 2026-11-28 for the whole brand.** The header mark
