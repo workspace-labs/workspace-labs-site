@@ -3,6 +3,17 @@
 All notable changes to this project. The version lives in `package.json` at this code root and
 moves once per board card (Rule 27).
 
+## [1.6.0] - 2026-11-28
+
+- **The new loop logo, the one he approved on 2026-11-28 for the whole brand.** The header mark
+  (`assets/logo-mark.png`, 96px) and the iPhone home-screen icon (`assets/apple-touch-icon.png`,
+  180px) are the 3D loop; the browser-tab icon (`assets/favicon-32.png`) is the flat loop, because
+  the 3D one turns to mush at 32px. The link-preview card (`assets/og-card.png`) was re-rendered
+  from `assets/og-card.source.html`, unchanged, so it now carries the new mark. Same file names,
+  so no page code changed. `DESIGN.md` "The mark" rewritten for the loop. Old pictures kept outside
+  the repo in `~/Desktop/Current-Work/Website-backups/logo-2026-11-28/`.
+- Owner's go in chat, no Backloop card.
+
 ## [1.5.1] - 2026-10-22
 
 - **Removed `TASK-apple-readiness.md` from the site root.** It was the task list for 1.4.0, and

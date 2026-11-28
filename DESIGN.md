@@ -66,24 +66,26 @@ uses the app's `--ok` and `--danger`.
 
 ## The mark
 
-The header carries **his own WorkSpace Labs logo** — the four interlocking pieces, navy and teal,
-with the glow — not a generated shape and not a letterform. Added 2026-08-30 at his explicit
-request, replacing the 11px CSS square the site launched with.
+The header carries **his own WorkSpace Labs logo** — since 1.6.0 (2026-11-28) the **loop**: a glossy
+3D infinity sign, the left half navy ceramic (the person), the right half glowing blue glass (the
+AI), a navy ball above the left and a blue spark above the right. He approved it on 2026-11-28 for
+the whole brand (Mac app 8.6.0, Tablet app 0.5.0, GitHub). It replaced the four interlocking pieces
+the site carried from 2026-08-30.
 
 | | |
 |---|---|
-| File | `assets/logo-mark.png` — the 1024px original, margin trimmed, exported at 96px |
+| File | `assets/logo-mark.png` — the 3D loop, exported at 96px |
 | Rendered at | **30 x 30**, `border-radius: 8px`, a `--line` hairline and a 1px soft shadow |
 | Why 96px | a 30px slot on a retina screen needs 3x, or the detail turns to mush |
-| Tab icon | `assets/favicon-32.png` (32px) and `assets/apple-touch-icon.png` (180px) |
+| Tab icon | `assets/favicon-32.png` is the **flat** loop (the 3D one is mush at 32px, same choice as the Mac app's 16/32 icons); `assets/apple-touch-icon.png` (180px) is the 3D loop |
 
-**The artwork has no transparency** — a light ground is baked in — so the mark reads as a small
-app-icon tile rather than a floating shape. That is deliberate: it says the site is about a real
-application. Do not attempt to key the background out; the glow has no clean edge.
+**The artwork has no transparency** — a soft light ground is baked in — so the mark reads as a
+small app-icon tile rather than a floating shape. That is deliberate: it says the site is about a
+real application.
 
-**The honest limit, measured before it shipped:** the raw file shrunk straight to 26px reads as a
-blue-grey smudge. Five options were rendered at true size and he chose this one having seen that.
-Any future resize starts from `logo-src.png` in the app repo, never from this 96px file.
+Any future resize starts from the approved masters in
+`~/Desktop/Current-Work/Workspace-Showcase-Private/logo-redesign/final/`
+(`workspace-labs-logo-3d-1024.png`, `workspace-labs-logo-flat-1024.png`), never from these small files.
 
 **The link-preview card uses this same identity, not a second one.** `assets/og-card.png` is
 built from the site's own font, this mark and the Overview capture, on `--space`, with the

@@ -47,7 +47,7 @@ archive/            the three shapes the site was chosen from, kept as the recor
 assets/screens/     eleven app windows, web-sized
 assets/screens/4k/  the same eleven at 4500 x 3000, so any later size is a resize
 assets/orbit/       the orbital artwork, plus the source HTML it re-renders from
-assets/logo-mark.png     the header mark — the logo trimmed and exported at 96px for a 30px slot
+assets/logo-mark.png     the header mark — the loop logo (approved 2026-11-28), exported at 96px for a 30px slot
 assets/favicon-32.png    the browser tab icon
 assets/apple-touch-icon.png  the 180px icon for an iOS home screen
 assets/og-card.png       the picture a shared link paints (2400 x 1260)

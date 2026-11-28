@@ -2,3 +2,4 @@
 - 1.4.0 - 2026-10-22 - Apple Developer readiness: hello@ contact address, © line and a privacy policy page at /privacy/ (TASK-apple-readiness.md; direct chat authorization, no Backloop card).
 - 1.5.0 - 2026-10-22 - Site refreshed to app 8.0.8: ten windows re-captured from a hidden private copy on a public-only catalog, gallery updated, 22 rules, rule card 3 replaced (direct chat authorization, no Backloop card).
 - 1.5.1 - 2026-10-22 - Remove TASK-apple-readiness.md from the site root: it named the owner and was served at a public URL (owner's go; no Backloop card).
+- 1.6.0 - 2026-11-28 - New loop logo: header mark, tab icon, home-screen icon and link-preview card (owner's go in chat; no Backloop card).
